@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --rosa: #e879a9;
+    --fuerte: #c84d83;
+    --claro: #fff0f6;
+    --texto: #503543;
+    --borde: #f0d1df;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--texto);
+    background: #fff7fa;
+}
+
+.pantalla {
+    min-height: 100vh;
+    padding: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+    background:
+        radial-gradient(circle at 10% 15%, #f8c9dd 0, transparent 30%),
+        radial-gradient(circle at 90% 85%, #fce2ed 0, transparent 35%),
+        #fff7fa;
+}
+
+.volver {
+    width: min(420px, 100%);
+    color: var(--fuerte);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.tarjeta-login {
+    background: white;
+    border: 1px solid var(--borde);
+    box-shadow: 0 18px 50px #b45c7e17;
+    border-radius: 25px;
+    padding: 38px;
+    width: min(420px, 100%);
+}
+
+.marca {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.icono {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: var(--claro);
+    color: var(--fuerte);
+    display: grid;
+    place-items: center;
+    margin: 0 auto 15px;
+    font: 700 22px 'Playfair Display', serif;
+    border: 1px dashed var(--rosa);
+}
+
+.marca h1 {
+    font: 700 27px 'Playfair Display', serif;
+}
+
+.marca h1 span {
+    color: var(--fuerte);
+}
+
+.marca p, .subtitulo {
+    color: #866c7a;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+h2 {
+    font: 700 23px 'Playfair Display', serif;
+}
+
+.formulario {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin: 17px 0 8px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+    background: #fffafd;
+    font: inherit;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: var(--fuerte);
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a93669;
+}
+
+.pie-login {
+    text-align: center;
+    margin-top: 25px;
+    color: #866c7a;
+    font-size: 12px;
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caja | El Hornito Dulce</title>
+    <link rel="stylesheet" href="css/caja.css">
+</head>
+<body>
+    <header class="encabezado">
+        <span class="logo">El Hornito <span>Dulce</span></span>
+        <div class="usuario">
+            <span>Panel de caja · Empleado</span>
+            <span>Caja abierta</span>
+        </div>
+    </header>
+
+    <main class="panel">
+        <aside class="menu-lateral">
+            <p class="etiqueta">MENÚ DE TRABAJO</p>
+            <span class="activo">Punto de venta</span>
+            <span>Pedidos en línea</span>
+            <span>Registro de ventas</span>
+            <span>Productos</span>
+        </aside>
+
+        <section class="contenido">
+            <div class="titulo">
+                <div>
+                    <p class="etiqueta">OPERACIONES</p>
+                    <h1>Punto de venta</h1>
+                    <p>Panel visual de atención a clientes en mostrador.</p>
+                </div>
+                <span class="estado">Caja abierta</span>
+            </div>
+
+            <div class="zona-caja">
+                <section class="catalogo">
+                    <h2>Productos</h2>
+
+                    <div class="filtros">
+                        <span>Todos</span>
+                        <span>Pasteles</span>
+                        <span>Rebanadas</span>
+                        <span>Bebidas</span>
+                    </div>
+
+                    <div class="productos">
+                        <article class="producto">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=400&q=80" alt="Pastel de fresas">
+                            <h3>Fresas & Vainilla</h3>
+                            <strong>$280.00</strong>
+                            <span class="boton-visual">Agregar</span>
+                        </article>
+
+                        <article class="producto">
+                            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80" alt="Pastel de chocolate">
+                            <h3>Choco-cariño</h3>
+                            <strong>$320.00</strong>
+                            <span class="boton-visual">Agregar</span>
+                        </article>
+
+                        <article class="producto">
+                            <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?auto=format&fit=crop&w=400&q=80" alt="Pastel rosa">
+                            <h3>Pink Dream</h3>
+                            <strong>$350.00</strong>
+                            <span class="boton-visual">Agregar</span>
+                        </article>
+
+                        <article class="producto">
+                            <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=400&q=80" alt="Pastel de chocolate">
+                            <h3>Chocolate Retro</h3>
+                            <strong>$380.00</strong>
+                            <span class="boton-visual">Agregar</span>
+                        </article>
+                    </div>
+                </section>
+
+                <aside class="ticket">
+                    <h2>Venta actual</h2>
+                    <p class="vacio">Los productos seleccionados aparecerán aquí.</p>
+
+                    <div class="linea">
+                        <span>Subtotal</span>
+                        <strong>$0.00</strong>
+                    </div>
+
+                    <div class="linea total">
+                        <span>Total</span>
+                        <strong>$0.00</strong>
+                    </div>
+
+                    <label>Método de pago</label>
+                    <div class="campo-visual">Efectivo</div>
+
+                    <label>Dinero recibido</label>
+                    <div class="campo-visual">$0.00</div>
+
+                    <span class="cobrar">Cobrar venta</span>
+
+                    <p class="nota">
+                        Vista de demostración: los importes no se calculan automáticamente.
+                    </p>
+                </aside>
+            </div>
+
+            <section class="comandas">
+                <h2>Pedidos en línea</h2>
+                <p class="descripcion">Pedidos que requieren revisión del personal.</p>
+
+                <div class="tabla-contenedor">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Pedido</th>
+                                <th>Cliente</th>
+                                <th>Producto</th>
+                                <th>Entrega</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#001</td>
+                                <td>María López</td>
+                                <td>Pink Dream</td>
+                                <td>17:00</td>
+                                <td><span class="pendiente">Pendiente</span></td>
+                            </tr>
+                            <tr>
+                                <td>#002</td>
+                                <td>Andrea Ruiz</td>
+                                <td>Choco-cariño</td>
+                                <td>18:30</td>
+                                <td><span class="preparacion">En preparación</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <p class="nota">
+                Esta pantalla es únicamente una representación visual.
+                No registra ventas, modifica pedidos ni procesa pagos.
+            </p>
+        </section>
+    </main>
+</body>
+</html>
