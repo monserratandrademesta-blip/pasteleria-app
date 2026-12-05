@@ -1,20 +1,25 @@
+﻿<?php
+$nombrePasteleria = "El Hornito Dulce";
+$tituloPagina = $nombrePasteleria . " | Pastelería";
+$enlacePedido = "pedido.php";
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>El Hornito Dulce | Pastelería</title>
+    <title><?php echo htmlspecialchars($tituloPagina, ENT_QUOTES, 'UTF-8'); ?></title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
     <header class="encabezado">
-        <a class="logo" href="index.html">El Hornito <span>Dulce</span></a>
+        <a class="logo" href="index.php">El Hornito <span>Dulce</span></a>
         <nav>
             <a href="#inicio">Inicio</a>
             <a href="#pasteles">Pasteles</a>
-            <a href="pedido.html" class="boton-nav">Hacer pedido</a>
+            <a href="<?php echo htmlspecialchars($enlacePedido, ENT_QUOTES, 'UTF-8'); ?>" class="boton-nav">Hacer pedido</a>
         </nav>
     </header>
     <main>
@@ -30,26 +35,26 @@
                     que merecen celebrarse.
                 </p>
                 <a href="#pasteles" class="boton">Descubrir nuestros pasteles</a>
-                <a href="pedido.html" class="enlace">
-                    Personaliza tu pastel →
+                <a href="<?php echo htmlspecialchars($enlacePedido, ENT_QUOTES, 'UTF-8'); ?>" class="enlace">
+                    Personaliza tu pastel &#8594;
                 </a>
             </div>
             <div class="hero-imagen">
                 <img
-                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85"
+                    src="img/pastel-principal.jpg"
                     alt="Pastel decorado con crema">
             </div>
         </section>
         <section class="destacados" id="pasteles">
             <div class="titulo-seccion">
                 <p class="etiqueta">NUESTROS PASTELES</p>
-                <h2>Un detalle para endulzar tu día</h2>
-                <p>Elige tu favorito para esa ocasión especial.</p>
+                <h2>Un detalle para endulzar tu d&#237;a</h2>
+                <p>Elige tu favorito para esa ocasi&#243;n especial.</p>
             </div>
             <div class="tarjetas">
                 <article class="pastel">
                     <img
-                        src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80"
+                        src="img/fresas-vainilla.jpg"
                         alt="Pastel de fresas">
                     <div class="pastel-info">
                         <h3>Fresas & Vainilla</h3>
@@ -59,23 +64,28 @@
                 </article>
                 <article class="pastel">
                     <img
-                        src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"
+                        src="img/choco-carino.jpg"
                         alt="Pastel de chocolate">
                     <div class="pastel-info">
-                        <h3>Choco-cariño</h3>
+                        <h3>Choco-cari&#241;o</h3>
                         <p>Chocolate intenso con relleno cremoso.</p>
                         <strong>Desde $320 MXN</strong>
                     </div>
                 </article>
             </div>
-            <a href="pedido.html" class="boton boton-centro">
+            <a href="<?php echo htmlspecialchars($enlacePedido, ENT_QUOTES, 'UTF-8'); ?>" class="boton boton-centro">
                 Hacer mi pedido
             </a>
         </section>
     </main>
     <footer>
-        <p>© 2026 El Hornito Dulce · Hecho con amor y azúcar</p>
-        <a href="login.html">Acceso para personal</a>
+        <p>&#169; 2026 El Hornito Dulce &#183; Hecho con amor y az&#250;car</p>
+        <a href="login.php">Acceso para personal</a>
     </footer>
 </body>
 </html>
+
+
+
+
+

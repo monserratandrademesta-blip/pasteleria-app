@@ -1,23 +1,29 @@
+﻿<?php
+$nombrePasteleria = "El Hornito Dulce";
+$tituloPagina = "Administración | " . $nombrePasteleria;
+$nombreUsuario = "Administrador";
+$nombrePanel = "Panel de administración";
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Administración | El Hornito Dulce</title>
+    <title><?php echo htmlspecialchars($tituloPagina, ENT_QUOTES, 'UTF-8'); ?></title>
     <link rel="stylesheet" href="css/admin.css">
 </head>
 <body>
     <header class="encabezado">
         <span class="logo">El Hornito <span>Dulce</span></span>
         <div class="usuario">
-            <span>Administrador</span>
-            <span class="sesion">Panel de administración</span>
+            <span><?php echo htmlspecialchars($nombreUsuario, ENT_QUOTES, 'UTF-8'); ?></span>
+            <span class="sesion"><?php echo htmlspecialchars($nombrePanel, ENT_QUOTES, 'UTF-8'); ?></span>
         </div>
     </header>
 
     <main class="panel">
         <aside class="lateral">
-            <p class="etiqueta">ADMINISTRACIÓN</p>
+            <p class="etiqueta">ADMINISTRACI&#211;N</p>
             <span class="activo">Resumen general</span>
             <span>Inventario</span>
             <span>Historial de ventas</span>
@@ -29,14 +35,14 @@
                 <div>
                     <p class="etiqueta">EL HORNITO DULCE</p>
                     <h1>Resumen general</h1>
-                    <p>Consulta el estado de tu pastelería.</p>
+                    <p>Consulta el estado de tu pasteler&#237;a.</p>
                 </div>
-                <span class="fecha">Panel de administración</span>
+                <span class="fecha">Panel de administraci&#243;n</span>
             </div>
 
             <section class="resumen">
                 <article class="indicador">
-                    <p>Ventas del día</p>
+                    <p>Ventas del d&#237;a</p>
                     <h2>$4,850.00</h2>
                     <span>Ingresos de ejemplo</span>
                 </article>
@@ -74,7 +80,7 @@
                         <thead>
                             <tr>
                                 <th>Producto</th>
-                                <th>Categoría</th>
+                                <th>Categor&#237;a</th>
                                 <th>Existencias</th>
                                 <th>Precio</th>
                                 <th>Estado</th>
@@ -118,7 +124,7 @@
                 <div class="encabezado-bloque">
                     <div>
                         <h2>Historial de ventas</h2>
-                        <p>Últimas operaciones de ejemplo.</p>
+                        <p>&#218;ltimas operaciones de ejemplo.</p>
                     </div>
                     <span class="enlace">Ventas registradas</span>
                 </div>
@@ -145,7 +151,7 @@
                             <tr>
                                 <td>V-002</td>
                                 <td>16/10/2026</td>
-                                <td>Pedido en línea</td>
+                                <td>Pedido en l&#237;nea</td>
                                 <td>Tarjeta</td>
                                 <td>$350.00</td>
                             </tr>
@@ -163,9 +169,10 @@
 
             <p class="nota">
                 Los importes, productos y ventas mostrados son ilustrativos.
-                Este panel es únicamente una representación visual.
+                Este panel es &#250;nicamente una representaciÃ³n visual.
             </p>
         </section>
     </main>
 </body>
 </html>
+

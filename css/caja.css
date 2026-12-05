@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
 
 :root {
     --fuerte: #c84d83;
@@ -179,9 +179,12 @@ button {
 }
 
 .producto img {
+    display: block;
     width: 100%;
-    height: 130px;
-    object-fit: cover;
+    height: auto;
+    max-height: none;
+    object-fit: unset;
+    object-position: center;
 }
 
 .producto h3 {
@@ -254,6 +257,9 @@ button {
 }
 
 .cobrar {
+    display: block;
+    text-align: center;
+    box-sizing: border-box;
     margin-top: 20px;
     width: 100%;
     background: var(--fuerte);
@@ -350,4 +356,18 @@ th {
     .productos {
         grid-template-columns: 1fr 1fr;
     }
+}
+
+
+
+
+
+/* Ajuste definitivo de fotografías del catálogo */
+.productos .producto img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    padding: 0 !important;
 }
