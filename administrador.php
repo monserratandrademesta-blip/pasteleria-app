@@ -1,7 +1,19 @@
 ﻿<?php
+session_start();
+
+// Verificar que exista una sesión de administrador
+if (
+    !isset($_SESSION['usu']) ||
+    !isset($_SESSION['rol']) ||
+    $_SESSION['rol'] !== 'administrador'
+) {
+    header("Location: login.php");
+    exit();
+}
+
 $nombrePasteleria = "El Hornito Dulce";
 $tituloPagina = "Administración | " . $nombrePasteleria;
-$nombreUsuario = "Administrador";
+$nombreUsuario = $_SESSION['nombre'] ?? "Administrador";
 $nombrePanel = "Panel de administración";
 ?>
 <!DOCTYPE html>
@@ -18,6 +30,7 @@ $nombrePanel = "Panel de administración";
         <div class="usuario">
             <span><?php echo htmlspecialchars($nombreUsuario, ENT_QUOTES, 'UTF-8'); ?></span>
             <span class="sesion"><?php echo htmlspecialchars($nombrePanel, ENT_QUOTES, 'UTF-8'); ?></span>
+            <a href="services/usuario.php?req=logout">Cerrar sesión</a>
         </div>
     </header>
 
@@ -169,10 +182,9 @@ $nombrePanel = "Panel de administración";
 
             <p class="nota">
                 Los importes, productos y ventas mostrados son ilustrativos.
-                Este panel es &#250;nicamente una representaciÃ³n visual.
+                Este panel es &#250;nicamente una representaci&#243;n visual.
             </p>
         </section>
     </main>
 </body>
 </html>
-

@@ -2,7 +2,7 @@
 
 if (!isset($_REQUEST['req'])) {
     header("Location: ../login.php");
-    die();
+    exit();
 }
 
 require_once("../classes/Usuario.class.php");
@@ -12,11 +12,25 @@ switch ($_REQUEST['req']) {
     case "Login":
 
         $logUsuario = new Usuario(
-            $_REQUEST["usu"],
-            $_REQUEST["pass"]
+            $_POST["usu"] ?? "",
+            $_POST["pass"] ?? ""
         );
 
         $logUsuario->login();
+
+        break;
+
+    case "Registro":
+
+        $nuevoUsuario = new Usuario(
+            trim($_POST["usu"] ?? ""),
+            $_POST["pass"] ?? ""
+        );
+
+        $nuevoUsuario->registrar(
+            trim($_POST["nombre"] ?? ""),
+            trim($_POST["correo"] ?? "")
+        );
 
         break;
 
@@ -30,9 +44,7 @@ switch ($_REQUEST['req']) {
     default:
 
         header("Location: ../login.php");
-        die();
-
-        break;
+        exit();
 }
 
 ?>

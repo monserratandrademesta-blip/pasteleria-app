@@ -1,7 +1,12 @@
 ﻿<?php
+session_start();
+
 $nombrePasteleria = "El Hornito Dulce";
 $tituloPagina = $nombrePasteleria . " | Pastelería";
 $enlacePedido = "pedido.php";
+
+$sesionIniciada = isset($_SESSION['usu']);
+$nombreUsuario = $_SESSION['nombre'] ?? $_SESSION['usu'] ?? '';
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -19,7 +24,12 @@ $enlacePedido = "pedido.php";
         <nav>
             <a href="#inicio">Inicio</a>
             <a href="#pasteles">Pasteles</a>
+
             <a href="<?php echo htmlspecialchars($enlacePedido, ENT_QUOTES, 'UTF-8'); ?>" class="boton-nav">Hacer pedido</a>
+
+            <?php if ($sesionIniciada): ?>
+                <a href="services/usuario.php?req=logout">Cerrar sesión</a>
+            <?php endif; ?>
         </nav>
     </header>
     <main>
@@ -84,8 +94,3 @@ $enlacePedido = "pedido.php";
     </footer>
 </body>
 </html>
-
-
-
-
-
