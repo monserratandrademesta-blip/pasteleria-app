@@ -8,43 +8,23 @@ if (!isset($_REQUEST['req'])) {
 require_once("../classes/Usuario.class.php");
 
 switch ($_REQUEST['req']) {
-
     case "Login":
-
-        $logUsuario = new Usuario(
-            $_POST["usu"] ?? "",
-            $_POST["pass"] ?? ""
-        );
-
-        $logUsuario->login();
-
+        $usuario = new Usuario($_POST["usu"] ?? "", $_POST["pass"] ?? "");
+        $usuario->login();
         break;
 
     case "Registro":
-
-        $nuevoUsuario = new Usuario(
-            trim($_POST["usu"] ?? ""),
-            $_POST["pass"] ?? ""
-        );
-
-        $nuevoUsuario->registrar(
-            trim($_POST["nombre"] ?? ""),
-            trim($_POST["correo"] ?? "")
-        );
-
+        $usuario = new Usuario(trim($_POST["usu"] ?? ""), $_POST["pass"] ?? "");
+        $usuario->registrar(trim($_POST["nombre"] ?? ""), trim($_POST["correo"] ?? ""));
         break;
 
     case "logout":
-
-        $outUsuario = new Usuario();
-        $outUsuario->logout();
-
+        $usuario = new Usuario();
+        $usuario->logout();
         break;
 
     default:
-
         header("Location: ../login.php");
         exit();
 }
-
 ?>

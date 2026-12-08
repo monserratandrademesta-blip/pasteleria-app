@@ -57,8 +57,7 @@ nav a {
     font-weight: 700;
 }
 
-.boton-nav,
-.boton {
+.boton-nav, .boton {
     background: var(--rosa-fuerte);
     color: var(--blanco);
     padding: 13px 22px;
@@ -67,8 +66,7 @@ nav a {
     transition: 0.2s;
 }
 
-.boton:hover,
-.boton-nav:hover {
+.boton:hover, .boton-nav:hover {
     background: #a93669;
     transform: translateY(-2px);
 }
@@ -263,8 +261,7 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .franja,
-    footer {
+    .franja, footer {
         flex-direction: column;
         text-align: center;
     }

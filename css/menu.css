@@ -9,6 +9,7 @@
     --borde: #f3d5e2;
 }
 
+/* Configuración general */
 * {
     margin: 0;
     padding: 0;
@@ -26,6 +27,11 @@ a {
     color: inherit;
 }
 
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Encabezado y navegación */
 .encabezado {
     padding: 22px 8%;
     display: flex;
@@ -64,6 +70,7 @@ nav a {
     cursor: pointer;
 }
 
+/* Contenido principal */
 .contenedor {
     max-width: 1150px;
     margin: auto;
@@ -82,10 +89,6 @@ nav a {
     font-weight: 700;
 }
 
-h1, h2, h3 {
-    font-family: 'Playfair Display', serif;
-}
-
 .introduccion h1 {
     font-size: clamp(35px, 5vw, 55px);
     margin: 12px 0;
@@ -95,6 +98,7 @@ h1, h2, h3 {
     color: #866c7a;
 }
 
+/* Categorías */
 .categorias {
     justify-content: center;
     flex-wrap: wrap;
@@ -119,6 +123,7 @@ section h2 {
     margin-bottom: 22px;
 }
 
+/* Productos */
 .productos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -159,6 +164,7 @@ section h2 {
     margin-bottom: 18px;
 }
 
+/* Productos personalizados */
 .personalizados {
     text-align: center;
     background: var(--claro);
@@ -170,6 +176,7 @@ section h2 {
     margin: 12px 0 22px;
 }
 
+/* Pie de página */
 footer {
     background: white;
     border-top: 1px solid var(--borde);
@@ -185,6 +192,7 @@ footer a {
     color: var(--fuerte);
 }
 
+/* Adaptación a celulares */
 @media (max-width: 650px) {
     .encabezado {
         flex-direction: column;

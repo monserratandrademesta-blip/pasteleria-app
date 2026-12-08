@@ -9,6 +9,7 @@
     --borde: #f0d1df;
 }
 
+/* Configuración general */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -27,6 +28,11 @@ a {
     font-weight: 700;
 }
 
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Encabezado */
 .encabezado {
     background: white;
     padding: 22px 8%;
@@ -45,6 +51,7 @@ a {
     color: var(--fuerte);
 }
 
+/* Contenedor y títulos */
 .contenedor {
     max-width: 850px;
     padding: 40px 22px 70px;
@@ -63,10 +70,6 @@ a {
     color: var(--fuerte);
 }
 
-h1, h2, h3 {
-    font-family: 'Playfair Display', serif;
-}
-
 .titulo h1 {
     font-size: 42px;
     margin: 12px 0;
@@ -76,6 +79,7 @@ h1, h2, h3 {
     color: #866c7a;
 }
 
+/* Formulario */
 .formulario {
     display: grid;
     gap: 22px;
@@ -126,6 +130,7 @@ textarea {
     gap: 18px;
 }
 
+/* Avisos y botón */
 .aviso {
     background: var(--claro);
     border-radius: 14px;
@@ -153,6 +158,7 @@ textarea {
     color: #866c7a;
 }
 
+/* Adaptación a celulares */
 @media (max-width: 600px) {
     .encabezado {
         gap: 12px;

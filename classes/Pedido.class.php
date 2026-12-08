@@ -2,26 +2,9 @@
 
 class Pedido {
 
-    function agregar(
-        $pastel,
-        $tamano,
-        $cantidad,
-        $sabor,
-        $mensaje,
-        $detalles,
-        $nombre,
-        $telefono,
-        $correo,
-        $entrega,
-        $direccion,
-        $fecha,
-        $hora
-    ) {
+    function agregar($pastel, $tamano, $cantidad, $sabor, $mensaje, $detalles, $nombre, $telefono, $correo, $entrega, $direccion, $fecha, $hora) {
 
-        $precios = [
-            "Fresas & Vainilla" => 280,
-            "Choco-cariño" => 320
-        ];
+        $precios = ["Fresas & Vainilla" => 280, "Choco-cariño" => 320];
 
         if (!isset($precios[$pastel]) || $cantidad < 1) {
             header("Location: ../pedido.php?error=1");
@@ -45,10 +28,7 @@ class Pedido {
             "hora" => $hora
         ];
 
-        if (!isset($_SESSION['pedidos'])) {
-            $_SESSION['pedidos'] = [];
-        }
-
+        $_SESSION['pedidos'] ??= [];
         $_SESSION['pedidos'][] = $nuevoPedido;
 
         header("Location: ../pedido.php?agregado=1");
@@ -56,14 +36,12 @@ class Pedido {
     }
 
     function confirmar() {
-
         if (empty($_SESSION['pedidos'])) {
             header("Location: ../pedido.php?error=2");
             exit();
         }
 
         $_SESSION['pedidoConfirmado'] = true;
-
         header("Location: ../pedido.php?confirmado=1");
         exit();
     }

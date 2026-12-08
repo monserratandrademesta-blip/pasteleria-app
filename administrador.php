@@ -1,7 +1,6 @@
 ﻿<?php
 session_start();
 
-// Verificar que exista una sesión de administrador
 if (
     !isset($_SESSION['usu']) ||
     !isset($_SESSION['rol']) ||
@@ -59,19 +58,16 @@ $nombrePanel = "Panel de administración";
                     <h2>$4,850.00</h2>
                     <span>Ingresos de ejemplo</span>
                 </article>
-
                 <article class="indicador">
                     <p>Pedidos recibidos</p>
                     <h2>18</h2>
                     <span>Pedidos de ejemplo</span>
                 </article>
-
                 <article class="indicador">
                     <p>Productos registrados</p>
                     <h2>24</h2>
                     <span>Productos de ejemplo</span>
                 </article>
-
                 <article class="indicador alerta">
                     <p>Existencias bajas</p>
                     <h2>3</h2>

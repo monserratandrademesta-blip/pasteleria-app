@@ -1,5 +1,4 @@
 <?php
-
 session_start();
 
 if (!isset($_REQUEST['req'])) {
@@ -9,12 +8,10 @@ if (!isset($_REQUEST['req'])) {
 
 require_once("../classes/Pedido.class.php");
 
+$pedido = new Pedido();
+
 switch ($_REQUEST['req']) {
-
     case "Agregar":
-
-        $pedido = new Pedido();
-
         $pedido->agregar(
             $_REQUEST['pastel'],
             $_REQUEST['tamano'],
@@ -30,18 +27,13 @@ switch ($_REQUEST['req']) {
             $_REQUEST['fecha'],
             $_REQUEST['hora']
         );
-
         break;
 
     case "Confirmar":
-
-        $pedido = new Pedido();
         $pedido->confirmar();
-
         break;
 
     default:
-
         header("Location: ../pedido.php");
         exit();
 }
